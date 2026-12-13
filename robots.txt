@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ar-musharrafhussain.github.io/Portfolio/sitemap.xml
